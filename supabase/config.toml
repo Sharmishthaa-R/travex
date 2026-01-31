@@ -1,0 +1,4 @@
+project_id = "gakwxojwharfdkzburet"
+
+[auth]
+enable_email_confirmations = false
